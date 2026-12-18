@@ -1,0 +1,12 @@
+n=1332 witness upper numerator: 144114699902115625
+Scale: 576460752303423488; smallest lower numerator for n=2..1331: 144136772010949560 at n=1326
+n=1 equality; 2..1331 strictly above 250037/1000000.
+ 125441 strips.out
+ 125441 blocks.out
+ 250882 total
+Renewal minimum (excluding endpoints) and last value: 0.2500374441584363 0.2499991521530711
+Rejected altered unit at 3 2
+Rejected altered unit at 14 1
+Rejected altered unit at 14 0
+3 Counter({(False, False): 4684, (True, True): 4684, (True, False): 4468, (False, True): 4468}) 1171/4576
+None Counter({(True, False): 18074, (False, True): 18074, (False, False): 14694, (True, True): 14694}) 7347/32768
